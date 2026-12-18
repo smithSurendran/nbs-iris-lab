@@ -1,0 +1,15 @@
+services:
+  iris:
+    image: intersystems/irishealth-community:latest-em
+    container_name: nbs-iris
+    hostname: nbs-iris
+
+    ports:
+      - "127.0.0.1:52773:52773"
+      - "127.0.0.1:1972:1972"
+      - "127.0.0.1:5000:5000"
+
+    cpus: 4.0
+    mem_limit: 4g
+
+    restart: unless-stopped

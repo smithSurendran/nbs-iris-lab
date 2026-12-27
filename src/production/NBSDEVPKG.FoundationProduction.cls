@@ -23,6 +23,8 @@ XData ProductionDefinition
   <Item Name="InboundRouter" Category="" ClassName="EnsLib.HL7.MsgRouter.RoutingEngine" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
     <Setting Target="Host" Name="BusinessRuleName">NBS.InboundRouter</Setting>
   </Item>
+  <Item Name="PatientWorkflow" Category="" ClassName="NBS.PatientWorkflow" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+  </Item>
 </Production>
 }
 

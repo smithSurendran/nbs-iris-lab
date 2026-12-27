@@ -10,7 +10,7 @@ XData RuleDefinition [ XMLNamespace = "http://www.intersystems.com/rule" ]
 <ruleSet name="" effectiveBegin="" effectiveEnd="">
 <rule name="">
 <when condition="Document.Name=&quot;ADT_A04&quot;" comment="">
-<send transform="NBS.NormalizeADT" target="PatientOutput"></send>
+<send transform="NBS.NormalizeADT" target="PatientWorkflow"></send>
 </when>
 <when condition="Document.Name=&quot;ADT_A08&quot;" comment="">
 <send transform="" target="PatientUpdateOutput"></send>

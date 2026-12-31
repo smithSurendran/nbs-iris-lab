@@ -25,6 +25,10 @@ XData ProductionDefinition
   </Item>
   <Item Name="PatientWorkflow" Category="" ClassName="NBS.PatientWorkflow" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
   </Item>
+  <Item Name="ReviewOutput" Category="" ClassName="EnsLib.HL7.Operation.FileOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="FilePath">/tmp/nbs-output/</Setting>
+    <Setting Target="Host" Name="Filename">review_%Q.hl7</Setting>
+  </Item>
 </Production>
 }
 
